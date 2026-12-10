@@ -1,20 +1,27 @@
-# Hi, I'm Fateme.
+<h1 align="center">Hey, I'm Fateme!</h1>
 
-I'm a Computer Science student interested in machine learning, programming, and research. I use this space to share my projects, coursework, and ongoing learning.
+<p align="center">
+  Computer Science Student<br>
+  <em>Curiosity, code, and a little bit of research.</em>
+</p>
 
-## Selected projects
+---
 
-| Project | Description |
-| --- | --- |
-| [Osimertinib Research](https://github.com/fatsed/osimertinib-dtp-research) | Ongoing research on the robustness of transcriptomic classifiers. |
-| [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant) | An educational implementation of evidence-based document question answering, inspired by Self-RAG. |
-| [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker) | A university project on Persian text classification. |
-| [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice) | Notebooks and exercises from my natural language processing course. |
+### A little about me
 
-## Currently exploring
+Exploring computer science through small projects, experiments, and research. Always learning something new.
 
-- Machine learning and model evaluation
-- Research methods and reproducible experiments
-- Practical Python development
+### What I'm working on
 
-[LinkedIn](https://www.linkedin.com/in/fateme-sedighizadeh/)
+- Exploring machine learning through research
+- Building projects while learning
+- Turning ideas into code
+
+---
+
+<p align="center">
+  <code>Python</code> &nbsp;·&nbsp;
+  <code>Jupyter</code> &nbsp;·&nbsp;
+  <code>Git</code> &nbsp;·&nbsp;
+  <code>VS Code</code>
+</p>
