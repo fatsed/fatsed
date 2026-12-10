@@ -19,9 +19,11 @@ Exploring computer science through small projects, experiments, and research. Al
 
 ---
 
+<h3 align="center">Tools I work with</h3>
+
 <p align="center">
-  <code>Python</code> &nbsp;·&nbsp;
-  <code>Jupyter</code> &nbsp;·&nbsp;
-  <code>Git</code> &nbsp;·&nbsp;
-  <code>VS Code</code>
+  <img alt="Python" src="https://img.shields.io/badge/Python-55536B?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-55536B?style=flat-square&amp;logo=jupyter&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-55536B?style=flat-square&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-55536B?style=flat-square&amp;logo=github&amp;logoColor=white">
 </p>
