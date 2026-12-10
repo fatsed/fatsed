@@ -13,7 +13,7 @@ Exploring computer science through small projects, experiments, and research. Al
 
 ### What I'm working on
 
-- Exploring machine learning through research
+- Exploring machine learning through my [current research project](https://github.com/fatsed/osimertinib-dtp-research)
 - Building projects while learning
 - Turning ideas into code
 
