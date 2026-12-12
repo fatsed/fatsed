@@ -11,11 +11,15 @@
 
 Exploring computer science through small projects, experiments, and research. Always learning something new.
 
-### What I'm working on
+### Current research
 
-- Exploring machine learning through my [current research project](https://github.com/fatsed/osimertinib-dtp-research)
-- Building projects while learning
-- Turning ideas into code
+[RankCert](https://github.com/fatsed/osimertinib-dtp-research) — rank-completion and shared-threshold certification for transcriptomic classifiers, with an osimertinib case study. Manuscript in preparation.
+
+### Selected projects
+
+- [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant) — document question answering, evidence retrieval and answer revision.
+- [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker) — Persian text classification with classical machine learning.
+- [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice) — notebooks and exercises for English and Persian text processing.
 
 ---
 
