@@ -2,14 +2,14 @@
 
 <p align="center">
   Computer Science Student<br>
-  <em>Curiosity, code, and a little bit of research.</em>
+  <em>Machine learning, NLP, and reliable prediction.</em>
 </p>
 
 ---
 
 ### A little about me
 
-Exploring computer science through small projects, experiments, and research. Always learning something new.
+I'm interested in machine learning, natural language processing, and the reliability of predictive models. I learn through hands-on projects and computational research.
 
 ### Current research
 
