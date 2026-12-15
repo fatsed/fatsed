@@ -1,15 +1,10 @@
 <h1 align="center">Hey, I'm Fateme!</h1>
 
 <p align="center">
-  Computer Science Student<br>
-  <em>Machine learning, NLP, and reliable prediction.</em>
+  Computer Science Student
 </p>
 
 ---
-
-### A little about me
-
-I'm interested in machine learning, natural language processing, and the reliability of predictive models. I learn through hands-on projects and computational research.
 
 ### Current research
 
