@@ -1,26 +1,20 @@
-<h1 align="center">Hi, I'm Fateme!</h1>
+<h1 align="center">Hey, I'm Fateme!</h1>
 
-<p align="center">
-  Computer Science Student · Machine Learning & Research
-</p>
+<p align="center">Computer Science Student</p>
 
-I'm interested in machine learning, algorithm design, and reliable AI. I enjoy exploring research questions through mathematical reasoning, computational experiments, and practical software projects.
+I'm currently working on machine learning projects and research.
 
-### Current research
+### Research
 
-**RankCert** — Exact rank-completion and shared-threshold certification for transcriptomic classifiers, with an osimertinib case study.
+**RankCert** — Rank-completion and shared-threshold certification for transcriptomic classifiers. (Work in progress)
 
-My current work explores classifier robustness under incomplete observations and uncertain decision thresholds. The manuscript is in preparation, and the research repository remains private.
+### Projects
 
-### Selected projects
+- [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant)
+- [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker)
+- [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice)
 
-| Project | Focus |
-| --- | --- |
-| [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant) | Evidence retrieval, document question answering, and answer revision |
-| [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker) | Persian text classification using classical machine learning |
-| [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice) | University notebooks and exercises in English and Persian NLP |
-
-### Tools I work with
+---
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-55536B?style=flat-square&amp;logo=python&amp;logoColor=white">
