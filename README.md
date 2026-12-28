@@ -1,31 +1,20 @@
-<h1 align="center">Hi, I'm Fateme.</h1>
-
+<h1 align="center">Hi, I'm Fateme!</h1>
 <p align="center">Computer Science Student</p>
 
-I'm a computer science student who enjoys learning new concepts and exploring different areas of computer science through coursework, personal projects, and independent study.
+I spend my free time taking courses, learning new things in computer science, and working on small projects.
 
-### Current Research
+### Research
 
-**RankCert** — Research on exact rank-completion and shared-threshold certification for classifiers under incomplete observations.
+**RankCert** — Rank-completion and shared-threshold certification for classifiers under incomplete observations (manuscript in preparation).
 
-*Manuscript in preparation.*
+I'm interested in machine learning, algorithm design, certified robustness, uncertainty quantification, and computational biology.
 
-### Selected Projects
+### Projects
 
-- [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant) — Evidence retrieval and answer refinement.
-- [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker) — Persian NLP and text classification.
-- [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice) — Natural language processing experiments.
+- [Self-RAG Evidence Assistant](https://github.com/fatsed/self-rag-evidence-assistant)
+- [Persian Customer Support Tone Checker](https://github.com/fatsed/CustomerSupportToneChecker)
+- [NLP Coursework and Practice](https://github.com/fatsed/nlp-coursework-and-practice)
 
-### Research Interests
+---
 
-Machine Learning · Certified Robustness · Algorithm Design · Uncertainty Quantification · Computational Biology
-
-### Tools & Technologies
-
-<img alt="Python" src="https://img.shields.io/badge/Python-55536B?style=flat-square">
-<img alt="Pandas" src="https://img.shields.io/badge/Pandas-55536B?style=flat-square">
-<img alt="SQL" src="https://img.shields.io/badge/SQL-55536B?style=flat-square">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-55536B?style=flat-square">
-<img alt="Flask" src="https://img.shields.io/badge/Flask-55536B?style=flat-square">
-<img alt="Git" src="https://img.shields.io/badge/Git-55536B?style=flat-square">
-<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-55536B?style=flat-square">
+<p><img alt="Python" src="https://img.shields.io/badge/Python-55536B?style=flat-square"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-55536B?style=flat-square"> <img alt="SQL" src="https://img.shields.io/badge/SQL-55536B?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-55536B?style=flat-square"> <img alt="Flask" src="https://img.shields.io/badge/Flask-55536B?style=flat-square"> <img alt="Git" src="https://img.shields.io/badge/Git-55536B?style=flat-square"> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-55536B?style=flat-square"></p>
