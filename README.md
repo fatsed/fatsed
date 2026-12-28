@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Fateme.</h1>
 
-<p align="center">Computer Science Student · Machine Learning &amp; Algorithm Design</p>
+<p align="center">Computer Science Student</p>
 
-I'm interested in the mathematical foundations of machine learning, reliable AI, and computational biology. My current work focuses on algorithm design, uncertainty, and the reliability of model predictions.
+I'm a computer science student who enjoys learning new concepts and exploring different areas of computer science through coursework, personal projects, and independent study.
 
 ### Current Research
 
@@ -23,10 +23,9 @@ Machine Learning · Certified Robustness · Algorithm Design · Uncertainty Quan
 ### Tools & Technologies
 
 <img alt="Python" src="https://img.shields.io/badge/Python-55536B?style=flat-square">
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-55536B?style=flat-square">
 <img alt="Pandas" src="https://img.shields.io/badge/Pandas-55536B?style=flat-square">
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-55536B?style=flat-square">
+<img alt="SQL" src="https://img.shields.io/badge/SQL-55536B?style=flat-square">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-55536B?style=flat-square">
-<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-55536B?style=flat-square">
+<img alt="Flask" src="https://img.shields.io/badge/Flask-55536B?style=flat-square">
 <img alt="Git" src="https://img.shields.io/badge/Git-55536B?style=flat-square">
 <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-55536B?style=flat-square">
